@@ -27,9 +27,6 @@ There are many job search portals in the market. the ultimate moto of my project
 
 To set up the JobPortal website locally, follow these steps:
 
-# 1. Clone the repository:
-
-   git clone https://github.com/perinbaraj777/JobPortal_Project_Retrace_NodeJS-ReactJS-MYSQL.git
 # open command prompt and run command:
    cd Retrace_JobPortal_Project
    
